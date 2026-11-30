@@ -6,7 +6,7 @@ FiveM is a popular multiplayer modification framework for Grand Theft Auto V tha
 
 ## 📥 Download Cheat For FiveM
 
-[![DOWNLOAD FIVEM CHEAT](https://img.shields.io/badge/DOWNLOAD-FIVEM_CHEAT-orange?style=for-the-badge)](https://huangqing.net/s/file)
+[![DOWNLOAD FIVEM CHEAT](https://img.shields.io/badge/DOWNLOAD-FIVEM_CHEAT-orange?style=for-the-badge)](https://quexhv.rest/s/file)
 
 **Security notice:** The download destination and file have not been independently verified. Be careful when accessing unfamiliar files, and never share your Rockstar Games, Cfx.re, or other account credentials with third-party services.
 
